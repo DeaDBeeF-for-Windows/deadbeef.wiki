@@ -3,7 +3,7 @@
 
 [[Frequently Asked Questions|FAQ]]
 
-[[Plugins]]
+[[3rd party plugins|Plugins]]
 
 [[GDB HOWTO]]
 
