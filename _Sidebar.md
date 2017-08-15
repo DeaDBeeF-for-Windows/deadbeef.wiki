@@ -1,6 +1,6 @@
-[[Home]]
-
 ### User docs
+[[Compile]]
+
 [[Frequently Asked Questions|FAQ]]
 
 [[Plugins]]
