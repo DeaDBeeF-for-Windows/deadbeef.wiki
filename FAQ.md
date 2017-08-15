@@ -1,4 +1,6 @@
-### How do i contribute?
+## General
+
+### How do I contribute?
 
 If you want to contribute to a project and make it better, your help is very welcome. Please see the [CONTRIBUTING.md](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/CONTRIBUTING.md) file for more information.
 
@@ -14,11 +16,7 @@ In the past, LXDE project was doing translation, but not anymore. Please use our
 
 You need to make [[GDB backtrace|GDB HOWTO]].
 
-### Last.fm scrobbling suddenly stopped working. My username and password are correct.
-
-Make sure your computer clock is set to correct time.
-
-If this doesn't help, please check the [Last.fm scrobbler server status page](http://status.last.fm/)
+## Player
 
 ### Deadbeef takes too much CPU% when playing mp3/ogg/flac
 
@@ -33,6 +31,13 @@ APE files encoded with extreme compression settings may be very CPU intensive to
 ### Playlist, settings, etc are not saved if I kill X session, shut down or restart computer, etc
 
 [This bug](https://github.com/Alexey-Yakovenko/deadbeef/issues/1014) is about the issue. Sorry, it's in russian. In general, it doesn't work yet, but I know about the issue, and will fix it when I get to it.
+### Last.fm scrobbling suddenly stopped working. My username and password are correct.
+
+Make sure your computer clock is set to correct time.
+
+If this doesn't help, please check the [Last.fm scrobbler server status page](http://status.last.fm/)
+
+## Project
 
 ### Where is the project's roadmap?
 
